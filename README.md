@@ -3,7 +3,7 @@
 
 **Due: Before Lecture ?? (9:25 AM)**
 
-*Note 1: Homework Assignment 5 must be completed individually*
+*Note 1: Homework Assignment must be completed individually*
 
 
 # Objective
