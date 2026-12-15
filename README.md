@@ -37,9 +37,10 @@ Try coming up with the solution by yourself. If you get stuck, you can check out
 
 ## Your Tasks:
 
-For this homework you need to complete two tasks:
+For this homework you need to complete three tasks:
   1) Have the user enter a year to check. 
-  2) Make the is_leap function to check if it is a leap year or not. 
+  2) Make the is_leap function to check if it is a leap year or not.
+  3) Ask if the user wants to check another year. 
  
 
 Before we explain the tasks, pay careful attention to the following notes and tips.
@@ -55,6 +56,7 @@ So you understand what we are shooting for, an example run looks like this:
 ```
 Enter a year: 2400
 This is a leap year.
+Would you like to enter another year (y/n)?: n
 ```
 
 another example is:
@@ -62,6 +64,10 @@ another example is:
 ```
 Enter a year: 1919
 This is not a leap year
+Would you like to enter another year (y/n)?: y
+Enter a year: 2020
+This is a leap year
+Would you like to enter another year (y/n)?: n
 ```
 
 
