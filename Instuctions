@@ -1,0 +1,25 @@
+Hello! 
+Instead of a slideshow this in-class activity will be using the whiteboard. 
+This is because most of the class is taught with slide-shows and powerpoints and this is another way to learn.
+This activity will explore how other people solve problems and how while it might be different it isn’t wrong. 
+Dealing with coding there are multiple ways to use loops, nested loops, conditionals, and functions to solve problems. 
+Covering the idea that problems can all be solved many ways but in coding classes trying to use 
+what is new to you and what was just learned is the best way to deepen your understanding and learn the material. 
+
+
+Prompt the students to think about their favorite sandwiches. 
+
+Then prompt the students to think about the best sandwich that has peanut butter on it. 
+
+Notice how the favorite sandwiches can range far and wide while those that specifically have to have 
+peanut butter on it are more similar even if they are still different. 
+
+This will be presented in class and will go with the Homework that I am designing. 
+
+
+Homework plan-
+The plan is to have 
+1. The user enter a year 
+2. The program checks if it is in fact a year and if not asks again for another year 
+3. Tests if the year is a leap year 
+4. Asks if the user wants to test another year. 
