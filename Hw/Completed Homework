@@ -1,0 +1,49 @@
+"""
+Name: Brook Koester
+Peers: (add any collaborators)
+References: (anything you checked to solve this)
+"""
+
+def get_year():
+  """ Add Your DocString Here """
+    year = int(input("Enter a year: "))   
+    return year
+    pass
+
+    # remove the default return and add your code
+
+def is_leap():
+    """ Add your own Docstring """
+   if (year % 4 == 0 and year % 100 != 0) or year % 400 == 0:
+        return "This is a leap year"
+    else:
+        return "This is not a leap year"
+    pass
+   # remove the default return and add your code
+
+def yearagain():
+  """ Add your own Docstring """
+again="y"
+  while again=="y": 
+    year=get_year()
+    while not year.isdecimal():
+        year = int(input("Not a year. Enter another year: "))
+        print(is_leap(year))  
+  again = input("Test another year? (y/n): ")
+
+  
+   # remove the default return and add your code
+
+#  The function main is INCOMPLETE, you must finish it
+# before you submit
+def main ():
+
+   yearagain()
+  
+    # No need to modify anything Below this line
+    print("The End")
+    
+
+# Do not modify these two lines
+if __name__ == "__main__":
+    main()
