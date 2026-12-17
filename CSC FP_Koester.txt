@@ -1,0 +1,29 @@
+﻿Brook Koester
+ 
+* Topic choices. Identify which topic you’ll use for the homework and which you’ll use for the in-class activity.
+* Homework plan. Describe the overall task and the three or four smaller tasks students will complete to accomplish it.
+* Activity plan. Describe what students will do, outline at least two prompts or steps, and explain how they will help surface or address the mistakes or misconceptions you identified.
+* GitHub progress. Include a screenshot of your repository, created through the final project assignment on GitHub, showing at least two commits. Edits to Markdown files count.
+Topic choices: 
+        Homework: Loops with and/or or nested loops 
+        In-class activity- conditionals
+
+
+Homework plan- The plan is to have 1. The user enter a year 2. The program checks if it is in fact a year and if not asks again for another year 3. Tests if the year is a leap year 4. Asks if the user wants to test another year. 
+
+
+Activity plan-  The plan is to explore the fact that there are so many different kinds of solutions based on the person. The same job can be done 5 different ways and with a bunch of different combinations of loops, functions, and conditional statements. That does not mean one is correct and one is wrong however, in this class we have to focus on what we are learning and trying new ways to do things. One prompt is how you could make a sandwich and everyone has their own ways and preferences and exploring that. Then the next one can be what is the most efficient sandwich aka the fastest sandwich to make and “run”. 
+
+
+
+
+Instead of a slideshow this in-class activity will be using the whiteboard. This is because most of the class is taught with slide-shows and powerpoints and this is another way to learn. This activity will explore how other people solve problems and how while it might be different it isn’t wrong. Dealing with coding there are multiple ways to use loops, nested loops, conditionals, and functions to solve problems. Covering the idea that problems can all be solved many ways but in coding classes trying to use what is new to you and what was just learned is the best way to deepen your understanding and learn the material. 
+
+
+Prompt the students to think about their favorite sandwiches. 
+
+
+Then prompt the students to think about the best sandwich that has peanut butter on it. 
+
+
+Notice how the favorite sandwiches can range far and wide while those that specifically have to have peanut butter on it are more similar even if they are still different.
